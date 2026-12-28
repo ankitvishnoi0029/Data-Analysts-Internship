@@ -5,7 +5,7 @@
 - `notebooks/` : Jupyter notebooks (Task 1 EDA, later SQL, stats, ML)
 - `scripts/` : reusable scripts (DB utility, automation pipeline)
 - `reports/` : final PDF report
-- `dashboards/` : Power BI / Tableau files
+
 
 ## Setup
 ```bash
